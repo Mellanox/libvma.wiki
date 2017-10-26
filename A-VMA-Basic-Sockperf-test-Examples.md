@@ -15,7 +15,7 @@ Notes:
 `$ VMA_SPEC=latency LD_PRELOAD=$VMA_LOAD numactl --cpunodebind=1 taskset -c 19,13 sockperf  sr  --msg-size 14 --ip 11.4.3.3 --port 19140 --tcp`
 
  * **Second machine run (Client side):**  
-`$ VMA_SPEC=latency LD_PRELOAD=$VMA_LOAD numactl --cpunodebind=1 taskset -c 19,13 sockperf  pp --time 4  --msg-size 14 --ip 11.4.3.3 --port 19140 –tcp`
+`$ VMA_SPEC=latency LD_PRELOAD=$VMA_LOAD numactl --cpunodebind=1 taskset -c 19,13 sockperf  pp --time 4  --msg-size 14 --ip 11.4.3.3 --port 19140 --tcp`
 
 
 ## Underload TCP 64Bytes
