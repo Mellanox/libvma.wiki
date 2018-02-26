@@ -12,7 +12,7 @@ You have two options:
 
 ####Build binary/shared-object####
   1. ./autogen.sh
-  2. ./configure --with-ofed=/usr --prefix=/usr --libdir=/usr/lib64 --includedir=/usr/include/mellanox --docdir=/usr/share/doc/libvma --sysconfdir=/etc
+  2. ./configure --with-ofed=/usr --prefix=/usr --libdir=/usr/lib64 --includedir=/usr/include --docdir=/usr/share/doc/libvma --sysconfdir=/etc
   3. make
 
 You can find libvma.so in _path_to_vma_source_dir_/src/vma/.libs/libvma.so.
