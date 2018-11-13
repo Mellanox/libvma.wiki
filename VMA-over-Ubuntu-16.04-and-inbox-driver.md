@@ -13,10 +13,13 @@ Follow the installation guide from Ubuntu. Make sure Kernel is newer than 4.4. U
     DISTRIB_CODENAME=xenial  
     DISTRIB_DESCRIPTION="Ubuntu Xenial Xerus (development branch)"
  
-#### 2. Verify a ConnectX-3 Pro is connected properly
- 
+#### 2. Verify Mellanox NIC is connected properly
+
     $ lspci | grep Mellanox
-    02:00.0 Network controller: Mellanox Technologies MT27520 Family [ConnectX-3 Pro]
+    15:00.0 Ethernet controller: Mellanox Technologies MT27700 Family [ConnectX-4]
+    15:00.1 Ethernet controller: Mellanox Technologies MT27700 Family [ConnectX-4]
+    1a:00.0 Ethernet controller: Mellanox Technologies MT28800 Family [ConnectX-5 Ex]
+    1a:00.1 Ethernet controller: Mellanox Technologies MT28800 Family [ConnectX-5 Ex]
  
 #### 3. Install Prerequisites:
 Basic drivers for user space access for Ethernet and Infiniband:
@@ -79,7 +82,7 @@ Load related drivers in system:
     $ mlxconfig -d /dev/mst/mt4103_pciconf0 set LINK_TYPE_P1=2 LINK_TYPE_P2=2
     $ reboot
  
-#### Verify drivers and ConnectX-3 are up
+#### Verify drivers are up
  
     $ ibstat
     CA 'mlx4_0'  
