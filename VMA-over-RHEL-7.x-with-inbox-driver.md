@@ -94,14 +94,10 @@ Follow the installation guide from Redhat
 
         chmod u+s /usr/lib64/libvma.so.8*
 
-### 5. Supported Mellanox NICs:
-   **1. RHEL-7.2**
-    
-    ConnectX3 – 2.34.5000
-    ConnectX3-Pro – 2.34.5000
-    ConnectX4 – 12.0100.6440
-
-   **2. RHEL-7.3**
+### 5. Supported Mellanox NICs:    
+    ConnectX3, ConnectX3 Pro
+    ConnectX4, ConnectX4 Lx
+    ConnectX5, ConnectX5 Ex
 
   Check the release notes link under chapter 1 [Supported HCAs Firmware Versions]
 
