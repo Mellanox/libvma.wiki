@@ -13,7 +13,7 @@ Have a question? please open a [github issue](https://github.com/Mellanox/libvma
 You can also ask in our VMA [discussion list](http://groups.google.com/group/libvma-dev).  
 
 ### Additional Information
-* Main VMA page on Mellanox.com: http://www.mellanox.com/vma/
+* Main VMA page on Nvidia.com: [click here](https://docs.nvidia.com/networking/software/accelerator-software/index.html#vma)
 * Check out the rest of the Wiki pages in this project
 * VMA Performance Tuning Guide in Nvidia community: https://community.mellanox.com/docs/DOC-2797
 * Understanding BIOS Configuration for Performance Tuning in Nvidia community: https://community.mellanox.com/docs/DOC-2488
