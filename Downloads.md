@@ -1,9 +1,3 @@
-#### GA Release
-Binary rpm's of VMA are distributed as an integral part of the MLNX_OFED installation package (install with '--vma' flag).  
-Download and install latest VMA GA release rpm as part of [MLNX_OFED GA package from Mellanox.com](http://www.mellanox.com/page/products_dyn?product_family=26&mtag=linux_sw_drivers).  
-
-MLNX_OFED installation package that includes VMA is available for most RHEL, SLES, Ubuntu and Fedora distributions.  
-
 For VMA main page on Nvidia website [click here](https://docs.nvidia.com/networking/software/accelerator-software/index.html#vma)
 
 #### Source Distribution  
