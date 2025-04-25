@@ -1,7 +1,24 @@
 ### Introduction
-NVIDIA's Messaging Accelerator (VMA) boosts performance for message-based and streaming applications such as those found in financial services market data environments and Web2.0 clusters. It allows application written over standard socket API
-to run over Ethernet from user-space with full network stack bypass. The result is a reduction in latency by as much as 300%, an increase in application throughput by as much as 200%, higher packets rates and better CPU utilization as compared to applications running on standard Ethernet interconnect networks.  
-  
+The NVIDIA® Messaging Accelerator (VMA) library accelerates latency-sensitive and throughput-demanding TCP and UDP socket-based applications by offloading traffic from the user-space directly to the network interface card (NIC) or Host Channel Adapter (HCA), without going through the kernel and the standard IP stack (kernel-bypass).
+
+VMA leverages the following benefits:
+Implements the legacy POSIX socket interface
+
+* Increases:
+> * Throughput
+> * Packets per Second (PPS)
+> * Requests per Second (RPS)
+
+* Reduces:
+> * Network latency
+> * The magnitude of network latency spikes
+> * Context switches and interrupts
+
+* Network congestion
+> * Data copying and moving in unicast and multicast applications
+> * Improves CPU utilization
+> * Compatible with Ethernet
+ 
 The [VMA architecture](Architecture) page includes additional information.
 
 ### Additional Information
