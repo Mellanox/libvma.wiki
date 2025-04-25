@@ -4,13 +4,9 @@ to run over Ethernet from user-space with full network stack bypass. The result 
   
 The [VMA architecture](Architecture) page includes additional information.
 
+### Additional Information
 Main VMA page on Nvidia.com: [click here](https://docs.nvidia.com/networking/software/accelerator-software/index.html#vma)
   
 ### Technical Support
 Have a question? please open a [github issue](https://github.com/Mellanox/libvma/issues) or contact support@nvidia.com.  
 You can also ask in our VMA [discussion list](http://groups.google.com/group/libvma-dev).  
-
-### Additional Information
-* Check out the rest of the Wiki pages in this project
-* VMA Performance Tuning Guide in Nvidia community: https://community.mellanox.com/docs/DOC-2797
-* Understanding BIOS Configuration for Performance Tuning in Nvidia community: https://community.mellanox.com/docs/DOC-2488
