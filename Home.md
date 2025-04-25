@@ -5,19 +5,19 @@ VMA leverages the following benefits:
 Implements the legacy POSIX socket interface
 
 * Increases:
-> * Throughput
-> * Packets per Second (PPS)
-> * Requests per Second (RPS)
+  * Throughput
+  * Packets per Second (PPS)
+  * Requests per Second (RPS)
 
 * Reduces:
-> * Network latency
-> * The magnitude of network latency spikes
-> * Context switches and interrupts
+  * Network latency
+  * The magnitude of network latency spikes
+  * Context switches and interrupts
 
 * Network congestion
-> * Data copying and moving in unicast and multicast applications
-> * Improves CPU utilization
-> * Compatible with Ethernet
+  * Data copying and moving in unicast and multicast applications
+  * Improves CPU utilization
+  * Compatible with Ethernet
  
 The [VMA architecture](Architecture) page includes additional information.
 
