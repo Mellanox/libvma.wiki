@@ -4,7 +4,7 @@ Download and install latest VMA GA release rpm as part of [MLNX_OFED GA package 
 
 MLNX_OFED installation package that includes VMA is available for most RHEL, SLES, Ubuntu and Fedora distributions.  
 
-For VMA main page on Mellanox website [click here](http://www.mellanox.com/vma)
+For VMA main page on Nvidia website [click here](https://docs.nvidia.com/networking/software/accelerator-software/index.html#vma)
 
 #### Source Distribution  
 Pull the latest stable VMA source tag from [github releases](https://github.com/Mellanox/libvma/releases) and follow the [VMA build instruction](Build-Instruction).
